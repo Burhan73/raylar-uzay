@@ -1,0 +1,15 @@
+RAYLAR: UZAY
+Copyright (c) 2026 Burhan. All rights reserved. / Tüm hakları saklıdır.
+
+This repository contains only the published build of the game for hosting.
+No permission is granted to copy, modify, redistribute, re-host, sell or create
+derivative works from any part of this software, its code, graphics or texts,
+without prior written permission from the copyright holder.
+
+Bu depo yalnızca oyunun yayın sürümünü barındırmak içindir. Yazılımın, kodun,
+görsellerin veya metinlerin herhangi bir bölümünün izinsiz kopyalanması,
+değiştirilmesi, yeniden yayınlanması, satılması veya türev çalışma
+oluşturulması yasaktır.
+
+Third-party components: three.js (MIT License). Planet textures: Solar System
+Scope (solarsystemscope.com), CC BY 4.0, based on NASA imagery.
